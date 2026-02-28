@@ -1,0 +1,27 @@
+.layout {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar p {
+  margin: 15px 0;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sidebar p:hover {
+  color: #2e7d32;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+  background-color: #fafafa;
+}
